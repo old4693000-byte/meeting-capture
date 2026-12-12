@@ -1,0 +1,13 @@
+會議留影 Windows x64 免安裝版
+
+在檔案總管選「全部解壓縮」，選一個你能寫入的資料夾。進入 MeetingCapture，雙擊 Start.cmd 開啟。若常用，可對 Start.cmd 按右鍵建立捷徑放在桌面。
+
+套件內含 Python、桌面介面、收音與本機轉錄所需元件，以及 faster-whisper-small 多語模型。第一次使用即可離線轉錄。按「開始錄音」才會啟動雙路收音。
+
+每場會議（含 WAV、截圖和逐字稿）存進同一個資料夾中的 meetings。要從舊版本帶回會議，請先停止並保存錄音，關閉程式，再把需要的整場會議子資料夾複製到新版的 meetings 中。若這是第一次使用，可自行建立 meetings 資料夾。
+
+移到其他位置時，先關閉程式，再搬移整個 MeetingCapture 資料夾。內附模型會跟著程式移動，自選外部模型則需在新電腦重新指定。
+
+要分享程式，請使用原始發行 ZIP。使用過的資料夾會包含你自己的會議及設定。
+
+執行環境授權見 runtime/LICENSE.txt、runtime/tcl 下的 license.terms 與各 Python 套件隨附的授權檔。模型轉換來源為 Systran/faster-whisper-small，原始模型為 OpenAI Whisper，授權附於 models/faster-whisper-small。

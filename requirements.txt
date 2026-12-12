@@ -1,0 +1,5 @@
+numpy>=1.26,<3
+Pillow>=10,<13
+PyAudioWPatch==0.2.12.8
+mss==10.1.0
+opencc-python-reimplemented==0.1.7
